@@ -1,0 +1,854 @@
+pl_name,hostname,mission
+KOI-1833 d,Kepler-968,Kepler
+KOI-984 b,KOI-984,Kepler
+Kepler-1003 b,Kepler-1003,Kepler
+Kepler-1004 b,Kepler-1004,Kepler
+Kepler-1006 b,Kepler-1006,Kepler
+Kepler-1017 b,Kepler-1017,Kepler
+Kepler-1018 b,Kepler-1018,Kepler
+Kepler-1021 b,Kepler-1021,Kepler
+Kepler-1023 b,Kepler-1023,Kepler
+Kepler-1028 b,Kepler-1028,Kepler
+Kepler-1030 b,Kepler-1030,Kepler
+Kepler-1034 b,Kepler-1034,Kepler
+Kepler-1036 b,Kepler-1036,Kepler
+Kepler-1038 b,Kepler-1038,Kepler
+Kepler-1038 c,Kepler-1038,Kepler
+Kepler-104 b,Kepler-104,Kepler
+Kepler-104 c,Kepler-104,Kepler
+Kepler-104 d,Kepler-104,Kepler
+Kepler-1040 b,Kepler-1040,Kepler
+Kepler-1041 b,Kepler-1041,Kepler
+Kepler-1043 b,Kepler-1043,Kepler
+Kepler-1046 b,Kepler-1046,Kepler
+Kepler-1048 b,Kepler-1048,Kepler
+Kepler-1067 b,Kepler-1067,Kepler
+Kepler-1067 c,Kepler-1067,Kepler
+Kepler-1068 b,Kepler-1068,Kepler
+Kepler-1076 b,Kepler-1076,Kepler
+Kepler-1078 b,Kepler-1078,Kepler
+Kepler-1081 b,Kepler-1081,Kepler
+Kepler-1086 b,Kepler-1086,Kepler
+Kepler-1086 c,Kepler-1086,Kepler
+Kepler-1089 b,Kepler-1089,Kepler
+Kepler-109 b,Kepler-109,Kepler
+Kepler-109 c,Kepler-109,Kepler
+Kepler-1093 b,Kepler-1093,Kepler
+Kepler-1093 c,Kepler-1093,Kepler
+Kepler-11 b,Kepler-11,Kepler
+Kepler-11 c,Kepler-11,Kepler
+Kepler-11 d,Kepler-11,Kepler
+Kepler-11 e,Kepler-11,Kepler
+Kepler-11 f,Kepler-11,Kepler
+Kepler-11 g,Kepler-11,Kepler
+Kepler-1123 b,Kepler-1123,Kepler
+Kepler-1124 b,Kepler-1124,Kepler
+Kepler-1129 b,Kepler-1129,Kepler
+Kepler-1129 c,Kepler-1129,Kepler
+Kepler-1133 b,Kepler-1133,Kepler
+Kepler-1144 b,Kepler-1144,Kepler
+Kepler-1147 b,Kepler-1147,Kepler
+Kepler-1152 b,Kepler-1152,Kepler
+Kepler-1154 b,Kepler-1154,Kepler
+Kepler-1154 c,Kepler-1154,Kepler
+Kepler-1160 b,Kepler-1160,Kepler
+Kepler-1167 b,Kepler-1167,Kepler
+Kepler-1168 b,Kepler-1168,Kepler
+Kepler-1169 b,Kepler-1169,Kepler
+Kepler-1174 b,Kepler-1174,Kepler
+Kepler-1176 b,Kepler-1176,Kepler
+Kepler-1186 b,Kepler-1186,Kepler
+Kepler-1188 b,Kepler-1188,Kepler
+Kepler-1191 b,Kepler-1191,Kepler
+Kepler-1193 b,Kepler-1193,Kepler
+Kepler-1194 b,Kepler-1194,Kepler
+Kepler-120 b,Kepler-120,Kepler
+Kepler-120 c,Kepler-120,Kepler
+Kepler-1203 b,Kepler-1203,Kepler
+Kepler-1206 b,Kepler-1206,Kepler
+Kepler-1208 b,Kepler-1208,Kepler
+Kepler-1210 b,Kepler-1210,Kepler
+Kepler-1212 b,Kepler-1212,Kepler
+Kepler-1217 b,Kepler-1217,Kepler
+Kepler-1220 b,Kepler-1220,Kepler
+Kepler-1225 b,Kepler-1225,Kepler
+Kepler-1238 b,Kepler-1238,Kepler
+Kepler-1245 b,Kepler-1245,Kepler
+Kepler-1245 c,Kepler-1245,Kepler
+Kepler-1246 b,Kepler-1246,Kepler
+Kepler-1250 b,Kepler-1250,Kepler
+Kepler-1252 b,Kepler-1252,Kepler
+Kepler-1253 b,Kepler-1253,Kepler
+Kepler-1254 b,Kepler-1254,Kepler
+Kepler-1254 c,Kepler-1254,Kepler
+Kepler-1254 d,Kepler-1254,Kepler
+Kepler-1262 b,Kepler-1262,Kepler
+Kepler-1268 b,Kepler-1268,Kepler
+Kepler-127 b,Kepler-127,Kepler
+Kepler-127 c,Kepler-127,Kepler
+Kepler-127 d,Kepler-127,Kepler
+Kepler-1276 b,Kepler-1276,Kepler
+Kepler-1286 b,Kepler-1286,Kepler
+Kepler-1288 b,Kepler-1288,Kepler
+Kepler-1293 b,Kepler-1293,Kepler
+Kepler-1294 b,Kepler-1294,Kepler
+Kepler-1295 b,Kepler-1295,Kepler
+Kepler-1296 b,Kepler-1296,Kepler
+Kepler-1297 b,Kepler-1297,Kepler
+Kepler-1303 b,Kepler-1303,Kepler
+Kepler-1307 b,Kepler-1307,Kepler
+Kepler-1308 b,Kepler-1308,Kepler
+Kepler-1309 b,Kepler-1309,Kepler
+Kepler-131 b,Kepler-131,Kepler
+Kepler-131 c,Kepler-131,Kepler
+Kepler-1315 b,Kepler-1315,Kepler
+Kepler-1315 c,Kepler-1315,Kepler
+Kepler-1322 b,Kepler-1322,Kepler
+Kepler-1322 c,Kepler-1322,Kepler
+Kepler-1323 b,Kepler-1323,Kepler
+Kepler-1332 b,Kepler-1332,Kepler
+Kepler-1333 b,Kepler-1333,Kepler
+Kepler-1351 b,Kepler-1351,Kepler
+Kepler-1353 b,Kepler-1353,Kepler
+Kepler-1357 b,Kepler-1357,Kepler
+Kepler-1362 b,Kepler-1362,Kepler
+Kepler-1363 b,Kepler-1363,Kepler
+Kepler-1365 b,Kepler-1365,Kepler
+Kepler-1365 c,Kepler-1365,Kepler
+Kepler-1368 b,Kepler-1368,Kepler
+Kepler-1374 b,Kepler-1374,Kepler
+Kepler-1384 b,Kepler-1384,Kepler
+Kepler-1395 b,Kepler-1395,Kepler
+Kepler-1397 b,Kepler-1397,Kepler
+Kepler-141 b,Kepler-141,Kepler
+Kepler-141 c,Kepler-141,Kepler
+Kepler-1410 b,Kepler-1410,Kepler
+Kepler-1415 b,Kepler-1415,Kepler
+Kepler-1416 b,Kepler-1416,Kepler
+Kepler-1423 b,Kepler-1423,Kepler
+Kepler-1424 b,Kepler-1424,Kepler
+Kepler-1435 b,Kepler-1435,Kepler
+Kepler-1441 b,Kepler-1441,Kepler
+Kepler-1445 b,Kepler-1445,Kepler
+Kepler-1446 b,Kepler-1446,Kepler
+Kepler-1452 b,Kepler-1452,Kepler
+Kepler-1453 b,Kepler-1453,Kepler
+Kepler-1455 b,Kepler-1455,Kepler
+Kepler-1456 b,Kepler-1456,Kepler
+Kepler-1458 b,Kepler-1458,Kepler
+Kepler-146 b,Kepler-146,Kepler
+Kepler-146 c,Kepler-146,Kepler
+Kepler-1460 b,Kepler-1460,Kepler
+Kepler-1463 b,Kepler-1463,Kepler
+Kepler-1472 b,Kepler-1472,Kepler
+Kepler-1476 b,Kepler-1476,Kepler
+Kepler-1478 b,Kepler-1478,Kepler
+Kepler-1479 b,Kepler-1479,Kepler
+Kepler-149 b,Kepler-149,Kepler
+Kepler-149 c,Kepler-149,Kepler
+Kepler-149 d,Kepler-149,Kepler
+Kepler-1492 b,Kepler-1492,Kepler
+Kepler-1502 b,Kepler-1502,Kepler
+Kepler-1504 b,Kepler-1504,Kepler
+Kepler-1505 b,Kepler-1505,Kepler
+Kepler-151 b,Kepler-151,Kepler
+Kepler-151 c,Kepler-151,Kepler
+Kepler-1510 b,Kepler-1510,Kepler
+Kepler-1512 b,Kepler-1512,Kepler
+Kepler-1517 b,Kepler-1517,Kepler
+Kepler-1518 b,Kepler-1518,Kepler
+Kepler-1518 c,Kepler-1518,Kepler
+Kepler-1527 b,Kepler-1527,Kepler
+Kepler-1528 b,Kepler-1528,Kepler
+Kepler-1530 b,Kepler-1530,Kepler
+Kepler-1530 c,Kepler-1530,Kepler
+Kepler-1530 d,Kepler-1530,Kepler
+Kepler-1531 b,Kepler-1531,Kepler
+Kepler-1534 b,Kepler-1534,Kepler
+Kepler-1535 b,Kepler-1535,Kepler
+Kepler-1536 b,Kepler-1536,Kepler
+Kepler-1544 b,Kepler-1544,Kepler
+Kepler-1546 b,Kepler-1546,Kepler
+Kepler-1547 b,Kepler-1547,Kepler
+Kepler-1552 b,Kepler-1552,Kepler
+Kepler-1564 b,Kepler-1564,Kepler
+Kepler-1565 b,Kepler-1565,Kepler
+Kepler-159 b,Kepler-159,Kepler
+Kepler-159 c,Kepler-159,Kepler
+Kepler-1591 b,Kepler-1591,Kepler
+Kepler-1601 b,Kepler-1601,Kepler
+Kepler-1603 b,Kepler-1603,Kepler
+Kepler-161 b,Kepler-161,Kepler
+Kepler-161 c,Kepler-161,Kepler
+Kepler-1613 b,Kepler-1613,Kepler
+Kepler-1618 b,Kepler-1618,Kepler
+Kepler-162 b,Kepler-162,Kepler
+Kepler-162 c,Kepler-162,Kepler
+Kepler-1627 b,Kepler-1627,Kepler
+Kepler-1628 b,Kepler-1628,Kepler
+Kepler-1629 b,Kepler-1629,Kepler
+Kepler-1639 b,Kepler-1639,Kepler
+Kepler-1651 b,Kepler-1651,Kepler
+Kepler-1665 b,Kepler-1665,Kepler
+Kepler-1666 b,Kepler-1666,Kepler
+Kepler-1666 c,Kepler-1666,Kepler
+Kepler-1672 b,Kepler-1672,Kepler
+Kepler-1673 b,Kepler-1673,Kepler
+Kepler-168 b,Kepler-168,Kepler
+Kepler-168 c,Kepler-168,Kepler
+Kepler-1684 b,Kepler-1684,Kepler
+Kepler-1689 b,Kepler-1689,Kepler
+Kepler-1702 b,Kepler-1702,Kepler
+Kepler-1709 b,Kepler-1709,Kepler
+Kepler-1712 b,Kepler-1712,Kepler
+Kepler-1713 b,Kepler-1713,Kepler
+Kepler-1714 b,Kepler-1714,Kepler
+Kepler-1719 b,Kepler-1719,Kepler
+Kepler-1723 b,Kepler-1723,Kepler
+Kepler-1729 b,Kepler-1729,Kepler
+Kepler-1738 b,Kepler-1738,Kepler
+Kepler-1741 b,Kepler-1741,Kepler
+Kepler-1744 b,Kepler-1744,Kepler
+Kepler-1748 b,Kepler-1748,Kepler
+Kepler-1757 b,Kepler-1757,Kepler
+Kepler-1759 b,Kepler-1759,Kepler
+Kepler-1760 b,Kepler-1760,Kepler
+Kepler-1765 b,Kepler-1765,Kepler
+Kepler-1766 b,Kepler-1766,Kepler
+Kepler-1779 b,Kepler-1779,Kepler
+Kepler-1785 b,Kepler-1785,Kepler
+Kepler-1787 b,Kepler-1787,Kepler
+Kepler-1790 b,Kepler-1790,Kepler
+Kepler-1798 b,Kepler-1798,Kepler
+Kepler-180 b,Kepler-180,Kepler
+Kepler-180 c,Kepler-180,Kepler
+Kepler-1802 b,Kepler-1802,Kepler
+Kepler-1802 c,Kepler-1802,Kepler
+Kepler-1806 b,Kepler-1806,Kepler
+Kepler-1817 b,Kepler-1817,Kepler
+Kepler-1820 b,Kepler-1820,Kepler
+Kepler-1821 b,Kepler-1821,Kepler
+Kepler-1826 b,Kepler-1826,Kepler
+Kepler-1832 b,Kepler-1832,Kepler
+Kepler-1833 b,Kepler-1833,Kepler
+Kepler-1838 b,Kepler-1838,Kepler
+Kepler-1854 b,Kepler-1854,Kepler
+Kepler-1855 b,Kepler-1855,Kepler
+Kepler-1856 b,Kepler-1856,Kepler
+Kepler-187 b,Kepler-187,Kepler
+Kepler-187 c,Kepler-187,Kepler
+Kepler-1876 b,Kepler-1876,Kepler
+Kepler-1878 b,Kepler-1878,Kepler
+Kepler-1883 b,Kepler-1883,Kepler
+Kepler-1886 b,Kepler-1886,Kepler
+Kepler-1893 b,Kepler-1893,Kepler
+Kepler-1895 b,Kepler-1895,Kepler
+Kepler-1898 b,Kepler-1898,Kepler
+Kepler-1904 b,Kepler-1904,Kepler
+Kepler-1909 b,Kepler-1909,Kepler
+Kepler-1919 b,Kepler-1919,Kepler
+Kepler-1926 b,Kepler-1926,Kepler
+Kepler-1928 b,Kepler-1928,Kepler
+Kepler-1931 b,Kepler-1931,Kepler
+Kepler-1936 b,Kepler-1936,Kepler
+Kepler-1944 b,Kepler-1944,Kepler
+Kepler-1946 b,Kepler-1946,Kepler
+Kepler-1957 b,Kepler-1957,Kepler
+Kepler-1960 b,Kepler-1960,Kepler
+Kepler-1961 b,Kepler-1961,Kepler
+Kepler-1968 b,Kepler-1968,Kepler
+Kepler-197 b,Kepler-197,Kepler
+Kepler-197 c,Kepler-197,Kepler
+Kepler-197 d,Kepler-197,Kepler
+Kepler-197 e,Kepler-197,Kepler
+Kepler-1976 b,Kepler-1976,Kepler
+Kepler-1979 b,Kepler-1979,Kepler
+Kepler-1986 b,Kepler-1986,Kepler
+Kepler-199 b,Kepler-199,Kepler
+Kepler-199 c,Kepler-199,Kepler
+Kepler-1995 b,Kepler-1995,Kepler
+Kepler-1996 b,Kepler-1996,Kepler
+Kepler-1996 c,Kepler-1996,Kepler
+Kepler-2001 b,Kepler-2001,Kepler
+Kepler-2001 c,Kepler-2001,Kepler
+Kepler-204 b,Kepler-204,Kepler
+Kepler-204 c,Kepler-204,Kepler
+Kepler-210 b,Kepler-210,Kepler
+Kepler-210 c,Kepler-210,Kepler
+Kepler-217 b,Kepler-217,Kepler
+Kepler-217 c,Kepler-217,Kepler
+Kepler-217 d,Kepler-217,Kepler
+Kepler-245 b,Kepler-245,Kepler
+Kepler-245 c,Kepler-245,Kepler
+Kepler-245 d,Kepler-245,Kepler
+Kepler-245 e,Kepler-245,Kepler
+Kepler-252 b,Kepler-252,Kepler
+Kepler-252 c,Kepler-252,Kepler
+Kepler-254 b,Kepler-254,Kepler
+Kepler-254 c,Kepler-254,Kepler
+Kepler-254 d,Kepler-254,Kepler
+Kepler-257 b,Kepler-257,Kepler
+Kepler-257 c,Kepler-257,Kepler
+Kepler-257 d,Kepler-257,Kepler
+Kepler-261 b,Kepler-261,Kepler
+Kepler-261 c,Kepler-261,Kepler
+Kepler-27 b,Kepler-27,Kepler
+Kepler-27 c,Kepler-27,Kepler
+Kepler-27 d,Kepler-27,Kepler
+Kepler-275 b,Kepler-275,Kepler
+Kepler-275 c,Kepler-275,Kepler
+Kepler-275 d,Kepler-275,Kepler
+Kepler-280 b,Kepler-280,Kepler
+Kepler-280 c,Kepler-280,Kepler
+Kepler-282 b,Kepler-282,Kepler
+Kepler-282 c,Kepler-282,Kepler
+Kepler-282 d,Kepler-282,Kepler
+Kepler-282 e,Kepler-282,Kepler
+Kepler-288 b,Kepler-288,Kepler
+Kepler-288 c,Kepler-288,Kepler
+Kepler-288 d,Kepler-288,Kepler
+Kepler-291 b,Kepler-291,Kepler
+Kepler-291 c,Kepler-291,Kepler
+Kepler-292 b,Kepler-292,Kepler
+Kepler-292 c,Kepler-292,Kepler
+Kepler-292 d,Kepler-292,Kepler
+Kepler-292 e,Kepler-292,Kepler
+Kepler-292 f,Kepler-292,Kepler
+Kepler-294 b,Kepler-294,Kepler
+Kepler-294 c,Kepler-294,Kepler
+Kepler-297 b,Kepler-297,Kepler
+Kepler-297 c,Kepler-297,Kepler
+Kepler-297 d,Kepler-297,Kepler
+Kepler-299 b,Kepler-299,Kepler
+Kepler-299 c,Kepler-299,Kepler
+Kepler-299 d,Kepler-299,Kepler
+Kepler-299 e,Kepler-299,Kepler
+Kepler-301 b,Kepler-301,Kepler
+Kepler-301 c,Kepler-301,Kepler
+Kepler-301 d,Kepler-301,Kepler
+Kepler-303 b,Kepler-303,Kepler
+Kepler-303 c,Kepler-303,Kepler
+Kepler-304 b,Kepler-304,Kepler
+Kepler-304 c,Kepler-304,Kepler
+Kepler-304 d,Kepler-304,Kepler
+Kepler-304 e,Kepler-304,Kepler
+Kepler-307 b,Kepler-307,Kepler
+Kepler-307 c,Kepler-307,Kepler
+Kepler-309 b,Kepler-309,Kepler
+Kepler-309 c,Kepler-309,Kepler
+Kepler-31 b,Kepler-31,Kepler
+Kepler-31 c,Kepler-31,Kepler
+Kepler-31 d,Kepler-31,Kepler
+Kepler-323 b,Kepler-323,Kepler
+Kepler-323 c,Kepler-323,Kepler
+Kepler-337 b,Kepler-337,Kepler
+Kepler-337 c,Kepler-337,Kepler
+Kepler-338 b,Kepler-338,Kepler
+Kepler-338 c,Kepler-338,Kepler
+Kepler-338 d,Kepler-338,Kepler
+Kepler-338 e,Kepler-338,Kepler
+Kepler-340 b,Kepler-340,Kepler
+Kepler-340 c,Kepler-340,Kepler
+Kepler-352 b,Kepler-352,Kepler
+Kepler-352 c,Kepler-352,Kepler
+Kepler-352 d,Kepler-352,Kepler
+Kepler-357 b,Kepler-357,Kepler
+Kepler-357 c,Kepler-357,Kepler
+Kepler-357 d,Kepler-357,Kepler
+Kepler-369 b,Kepler-369,Kepler
+Kepler-369 c,Kepler-369,Kepler
+Kepler-370 b,Kepler-370,Kepler
+Kepler-370 c,Kepler-370,Kepler
+Kepler-372 b,Kepler-372,Kepler
+Kepler-372 c,Kepler-372,Kepler
+Kepler-372 d,Kepler-372,Kepler
+Kepler-376 b,Kepler-376,Kepler
+Kepler-376 c,Kepler-376,Kepler
+Kepler-377 b,Kepler-377,Kepler
+Kepler-377 c,Kepler-377,Kepler
+Kepler-380 b,Kepler-380,Kepler
+Kepler-380 c,Kepler-380,Kepler
+Kepler-390 b,Kepler-390,Kepler
+Kepler-390 c,Kepler-390,Kepler
+Kepler-391 b,Kepler-391,Kepler
+Kepler-391 c,Kepler-391,Kepler
+Kepler-392 b,Kepler-392,Kepler
+Kepler-392 c,Kepler-392,Kepler
+Kepler-400 b,Kepler-400,Kepler
+Kepler-400 c,Kepler-400,Kepler
+Kepler-404 b,Kepler-404,Kepler
+Kepler-404 c,Kepler-404,Kepler
+Kepler-417 b,Kepler-417,Kepler
+Kepler-417 c,Kepler-417,Kepler
+Kepler-418 b,Kepler-418,Kepler
+Kepler-418 c,Kepler-418,Kepler
+Kepler-42 b,Kepler-42,Kepler
+Kepler-42 c,Kepler-42,Kepler
+Kepler-42 d,Kepler-42,Kepler
+Kepler-422 b,Kepler-422,Kepler
+Kepler-424 b,Kepler-424,Kepler
+Kepler-433 b,Kepler-433,Kepler
+Kepler-434 b,Kepler-434,Kepler
+Kepler-436 b,Kepler-436,Kepler
+Kepler-436 c,Kepler-436,Kepler
+Kepler-443 b,Kepler-443,Kepler
+Kepler-45 b,Kepler-45,Kepler
+Kepler-453 b,Kepler-453,Kepler
+Kepler-465 b,Kepler-465,Kepler
+Kepler-467 b,Kepler-467,Kepler
+Kepler-478 b,Kepler-478,Kepler
+Kepler-484 b,Kepler-484,Kepler
+Kepler-487 b,Kepler-487,Kepler
+Kepler-487 c,Kepler-487,Kepler
+Kepler-487 d,Kepler-487,Kepler
+Kepler-489 b,Kepler-489,Kepler
+Kepler-495 b,Kepler-495,Kepler
+Kepler-495 c,Kepler-495,Kepler
+Kepler-500 b,Kepler-500,Kepler
+Kepler-511 b,Kepler-511,Kepler
+Kepler-511 c,Kepler-511,Kepler
+Kepler-517 b,Kepler-517,Kepler
+Kepler-528 b,Kepler-528,Kepler
+Kepler-530 b,Kepler-530,Kepler
+Kepler-535 b,Kepler-535,Kepler
+Kepler-541 b,Kepler-541,Kepler
+Kepler-553 b,Kepler-553,Kepler
+Kepler-553 c,Kepler-553,Kepler
+Kepler-554 b,Kepler-554,Kepler
+Kepler-560 b,Kepler-560,Kepler
+Kepler-562 b,Kepler-562,Kepler
+Kepler-57 b,Kepler-57,Kepler
+Kepler-57 c,Kepler-57,Kepler
+Kepler-574 b,Kepler-574,Kepler
+Kepler-575 b,Kepler-575,Kepler
+Kepler-581 b,Kepler-581,Kepler
+Kepler-587 b,Kepler-587,Kepler
+Kepler-592 b,Kepler-592,Kepler
+Kepler-594 b,Kepler-594,Kepler
+Kepler-60 b,Kepler-60,Kepler
+Kepler-60 c,Kepler-60,Kepler
+Kepler-60 d,Kepler-60,Kepler
+Kepler-600 b,Kepler-600,Kepler
+Kepler-601 b,Kepler-601,Kepler
+Kepler-604 b,Kepler-604,Kepler
+Kepler-607 b,Kepler-607,Kepler
+Kepler-607 c,Kepler-607,Kepler
+Kepler-612 b,Kepler-612,Kepler
+Kepler-614 b,Kepler-614,Kepler
+Kepler-620 b,Kepler-620,Kepler
+Kepler-621 b,Kepler-621,Kepler
+Kepler-625 b,Kepler-625,Kepler
+Kepler-625 c,Kepler-625,Kepler
+Kepler-630 b,Kepler-630,Kepler
+Kepler-632 b,Kepler-632,Kepler
+Kepler-639 b,Kepler-639,Kepler
+Kepler-653 b,Kepler-653,Kepler
+Kepler-653 c,Kepler-653,Kepler
+Kepler-66 b,Kepler-66,Kepler
+Kepler-664 b,Kepler-664,Kepler
+Kepler-665 b,Kepler-665,Kepler
+Kepler-67 b,Kepler-67,Kepler
+Kepler-670 b,Kepler-670,Kepler
+Kepler-674 b,Kepler-674,Kepler
+Kepler-675 b,Kepler-675,Kepler
+Kepler-677 b,Kepler-677,Kepler
+Kepler-680 b,Kepler-680,Kepler
+Kepler-688 b,Kepler-688,Kepler
+Kepler-693 b,Kepler-693,Kepler
+Kepler-696 b,Kepler-696,Kepler
+Kepler-700 b,Kepler-700,Kepler
+Kepler-701 b,Kepler-701,Kepler
+Kepler-705 b,Kepler-705,Kepler
+Kepler-707 b,Kepler-707,Kepler
+Kepler-713 b,Kepler-713,Kepler
+Kepler-718 b,Kepler-718,Kepler
+Kepler-723 b,Kepler-723,Kepler
+Kepler-732 b,Kepler-732,Kepler
+Kepler-732 c,Kepler-732,Kepler
+Kepler-737 b,Kepler-737,Kepler
+Kepler-74 b,Kepler-74,Kepler
+Kepler-740 b,Kepler-740,Kepler
+Kepler-750 b,Kepler-750,Kepler
+Kepler-750 c,Kepler-750,Kepler
+Kepler-754 b,Kepler-754,Kepler
+Kepler-755 b,Kepler-755,Kepler
+Kepler-755 c,Kepler-755,Kepler
+Kepler-767 b,Kepler-767,Kepler
+Kepler-78 b,Kepler-78,Kepler
+Kepler-790 b,Kepler-790,Kepler
+Kepler-792 b,Kepler-792,Kepler
+Kepler-796 b,Kepler-796,Kepler
+Kepler-798 b,Kepler-798,Kepler
+Kepler-80 b,Kepler-80,Kepler
+Kepler-80 c,Kepler-80,Kepler
+Kepler-80 d,Kepler-80,Kepler
+Kepler-80 e,Kepler-80,Kepler
+Kepler-80 f,Kepler-80,Kepler
+Kepler-80 g,Kepler-80,Kepler
+Kepler-801 b,Kepler-801,Kepler
+Kepler-804 b,Kepler-804,Kepler
+Kepler-804 c,Kepler-804,Kepler
+Kepler-808 b,Kepler-808,Kepler
+Kepler-809 b,Kepler-809,Kepler
+Kepler-819 b,Kepler-819,Kepler
+Kepler-821 b,Kepler-821,Kepler
+Kepler-827 b,Kepler-827,Kepler
+Kepler-828 b,Kepler-828,Kepler
+Kepler-830 b,Kepler-830,Kepler
+Kepler-836 b,Kepler-836,Kepler
+Kepler-846 b,Kepler-846,Kepler
+Kepler-848 b,Kepler-848,Kepler
+Kepler-849 b,Kepler-849,Kepler
+Kepler-861 b,Kepler-861,Kepler
+Kepler-862 b,Kepler-862,Kepler
+Kepler-864 b,Kepler-864,Kepler
+Kepler-864 c,Kepler-864,Kepler
+Kepler-869 b,Kepler-869,Kepler
+Kepler-87 b,Kepler-87,Kepler
+Kepler-87 c,Kepler-87,Kepler
+Kepler-878 b,Kepler-878,Kepler
+Kepler-887 b,Kepler-887,Kepler
+Kepler-887 c,Kepler-887,Kepler
+Kepler-889 b,Kepler-889,Kepler
+Kepler-899 b,Kepler-899,Kepler
+Kepler-91 b,Kepler-91,Kepler
+Kepler-922 b,Kepler-922,Kepler
+Kepler-923 b,Kepler-923,Kepler
+Kepler-926 b,Kepler-926,Kepler
+Kepler-929 b,Kepler-929,Kepler
+Kepler-930 b,Kepler-930,Kepler
+Kepler-936 b,Kepler-936,Kepler
+Kepler-939 b,Kepler-939,Kepler
+Kepler-940 b,Kepler-940,Kepler
+Kepler-942 b,Kepler-942,Kepler
+Kepler-943 b,Kepler-943,Kepler
+Kepler-946 b,Kepler-946,Kepler
+Kepler-947 b,Kepler-947,Kepler
+Kepler-949 b,Kepler-949,Kepler
+Kepler-949 c,Kepler-949,Kepler
+Kepler-952 b,Kepler-952,Kepler
+Kepler-953 b,Kepler-953,Kepler
+Kepler-953 c,Kepler-953,Kepler
+Kepler-954 b,Kepler-954,Kepler
+Kepler-962 b,Kepler-962,Kepler
+Kepler-968 b,Kepler-968,Kepler
+Kepler-968 c,Kepler-968,Kepler
+Kepler-970 b,Kepler-970,Kepler
+Kepler-979 b,Kepler-979,Kepler
+Kepler-990 b,Kepler-990,Kepler
+Kepler-990 c,Kepler-990,Kepler
+Kepler-993 b,Kepler-993,Kepler
+Kepler-994 b,Kepler-994,Kepler
+DS Tuc A b,DS Tuc A,TESS
+GJ 238 b,GJ 238,TESS
+GJ 341 b,GJ 341,TESS
+GJ 367 b,GJ 367,TESS
+HD 152843 b,HD 152843,TESS
+HD 152843 c,HD 152843,TESS
+HD 202772 A b,HD 202772 A,TESS
+HD 20329 b,HD 20329,TESS
+HD 207496 b,HD 207496,TESS
+HD 213885 b,HD 213885,TESS
+HD 235088 b,HD 235088,TESS
+HD 28109 b,HD 28109,TESS
+HD 28109 c,HD 28109,TESS
+HD 28109 d,HD 28109,TESS
+HD 50554 c,HD 50554,TESS
+HD 50554 d,HD 50554,TESS
+HD 63433 b,HD 63433,TESS
+HD 63433 c,HD 63433,TESS
+HD 63433 d,HD 63433,TESS
+HD 63935 b,HD 63935,TESS
+HD 93963 A b,HD 93963 A,TESS
+HD 93963 A c,HD 93963 A,TESS
+HIP 65 A b,HIP 65 A,TESS
+HIP 8152 b,HIP 8152,TESS
+HIP 8152 c,HIP 8152,TESS
+HIP 94235 b,HIP 94235,TESS
+HIP 9618 b,HIP 9618,TESS
+HIP 9618 c,HIP 9618,TESS
+HR 858 b,HR 858,TESS
+HR 858 c,HR 858,TESS
+HR 858 d,HR 858,TESS
+IRAS 04125+2902 b,IRAS 04125+2902,TESS
+L 98-59 b,L 98-59,TESS
+L 98-59 c,L 98-59,TESS
+L 98-59 d,L 98-59,TESS
+LHS 1903 b,LHS 1903,TESS
+LHS 1903 c,LHS 1903,TESS
+LHS 1903 d,LHS 1903,TESS
+LHS 3844 b,LHS 3844,TESS
+LHS 475 b,LHS 475,TESS
+LP 714-47 b,LP 714-47,TESS
+LP 890-9 b,LP 890-9,TESS
+LTT 1445 A b,LTT 1445 A,TESS
+LTT 1445 A c,LTT 1445 A,TESS
+LTT 9779 b,LTT 9779,TESS
+NGTS-20 b,NGTS-20,TESS
+NGTS-33 b,NGTS-33,TESS
+TIC 117642575 b,TIC 117642575,TESS
+TIC 139270665 b,TIC 139270665,TESS
+TIC 150070085 b,TIC 150070085,TESS
+TIC 188624430 b,TIC 188624430,TESS
+TIC 18942729 b,TIC 18942729,TESS
+TIC 245076932 b,TIC 245076932,TESS
+TIC 249022743 b,TIC 249022743,TESS
+TIC 356227008 b,TIC 356227008,TESS
+TIC 38825265 b,TIC 38825265,TESS
+TIC 390586021 b,TIC 390586021,TESS
+TIC 393818343 b,TIC 393818343,TESS
+TIC 423703298 b,TIC 423703298,TESS
+TIC 437041147 b,TIC 437041147,TESS
+TIC 77552382 b,TIC 77552382,TESS
+TOI-1036 b,TOI-1036,TESS
+TOI-1062 b,TOI-1062,TESS
+TOI-1117 b,TOI-1117,TESS
+TOI-1130 b,TOI-1130,TESS
+TOI-1130 c,TOI-1130,TESS
+TOI-1154 b,TOI-1154,TESS
+TOI-1194 b,TOI-1194,TESS
+TOI-1226 b,TOI-1226,TESS
+TOI-1248 b,TOI-1248,TESS
+TOI-1260 b,TOI-1260,TESS
+TOI-1260 c,TOI-1260,TESS
+TOI-1260 d,TOI-1260,TESS
+TOI-1266 b,TOI-1266,TESS
+TOI-1266 c,TOI-1266,TESS
+TOI-1268 b,TOI-1268,TESS
+TOI-1279 b,TOI-1279,TESS
+TOI-1291 b,TOI-1291,TESS
+TOI-1294 b,TOI-1294,TESS
+TOI-1295 b,TOI-1295,TESS
+TOI-1296 b,TOI-1296,TESS
+TOI-1298 b,TOI-1298,TESS
+TOI-1301.01,TOI-1301,TESS
+TOI-1333 b,TOI-1333,TESS
+TOI-1347 b,TOI-1347,TESS
+TOI-1347 c,TOI-1347,TESS
+TOI-1422 b,TOI-1422,TESS
+TOI-1437 b,TOI-1437,TESS
+TOI-1442 b,TOI-1442,TESS
+TOI-1450 A b,TOI-1450 A,TESS
+TOI-1467 b,TOI-1467,TESS
+TOI-1472 b,TOI-1472,TESS
+TOI-1516 b,TOI-1516,TESS
+TOI-1601 b,TOI-1601,TESS
+TOI-1659.01,TOI-1659,TESS
+TOI-1669 c,TOI-1669,TESS
+TOI-169 b,TOI-169,TESS
+TOI-1691 b,TOI-1691,TESS
+TOI-1722 b,TOI-1722,TESS
+TOI-1739 b,TOI-1739,TESS
+TOI-1751 b,TOI-1751,TESS
+TOI-1758 b,TOI-1758,TESS
+TOI-1759 b,TOI-1759,TESS
+TOI-1768.01,TOI-1768,TESS
+TOI-1774.01,TOI-1774,TESS
+TOI-1776 b,TOI-1776,TESS
+TOI-178 b,TOI-178,TESS
+TOI-178 c,TOI-178,TESS
+TOI-178 d,TOI-178,TESS
+TOI-178 e,TOI-178,TESS
+TOI-178 g,TOI-178,TESS
+TOI-1782.01,TOI-1782,TESS
+TOI-1782.02,TOI-1782,TESS
+TOI-1789 b,TOI-1789,TESS
+TOI-1798.01,TOI-1798,TESS
+TOI-1798.02,TOI-1798,TESS
+TOI-1806 c,TOI-1806,TESS
+TOI-1806 d,TOI-1806,TESS
+TOI-1806.01,TOI-1806,TESS
+TOI-1811 b,TOI-1811,TESS
+TOI-1820 b,TOI-1820,TESS
+TOI-1836 b,TOI-1836,TESS
+TOI-1836 c,TOI-1836,TESS
+TOI-1842 b,TOI-1842,TESS
+TOI-1855 b,TOI-1855,TESS
+TOI-1883 b,TOI-1883,TESS
+TOI-1937 A b,TOI-1937 A,TESS
+TOI-198 b,TOI-198,TESS
+TOI-199 b,TOI-199,TESS
+TOI-201 b,TOI-201,TESS
+TOI-201 d,TOI-201,TESS
+TOI-2010 b,TOI-2010,TESS
+TOI-2015 b,TOI-2015,TESS
+TOI-2031 A b,TOI-2031 A,TESS
+TOI-2049 b,TOI-2049,TESS
+TOI-206 b,TOI-206,TESS
+TOI-2088 b,TOI-2088,TESS
+TOI-209 b,TOI-209,TESS
+TOI-2092 b,TOI-2092,TESS
+TOI-2095 b,TOI-2095,TESS
+TOI-2095 c,TOI-2095,TESS
+TOI-2109 b,TOI-2109,TESS
+TOI-2114 b,TOI-2114,TESS
+TOI-2128 b,TOI-2128,TESS
+TOI-2134 b,TOI-2134,TESS
+TOI-2134 c,TOI-2134,TESS
+TOI-214 b,TOI-214,TESS
+TOI-214 c,TOI-214,TESS
+TOI-2141 b,TOI-2141,TESS
+TOI-2169 A b,TOI-2169 A,TESS
+TOI-2200 b,TOI-2200,TESS
+TOI-2202 b,TOI-2202,TESS
+TOI-2238 b,TOI-2238,TESS
+TOI-2267 b,TOI-2267 A,TESS
+TOI-2267 c,TOI-2267 A,TESS
+TOI-2267 d,TOI-2267 B,TESS
+TOI-2285 b,TOI-2285,TESS
+TOI-2345 b,TOI-2345,TESS
+TOI-2345 c,TOI-2345,TESS
+TOI-2379 b,TOI-2379,TESS
+TOI-238 b,TOI-238,TESS
+TOI-2406 b,TOI-2406,TESS
+TOI-2407 b,TOI-2407,TESS
+TOI-244 b,TOI-244,TESS
+TOI-2441 b,TOI-2441,TESS
+TOI-2445 b,TOI-2445,TESS
+TOI-2447 b,TOI-2447,TESS
+TOI-2453 b,TOI-2453,TESS
+TOI-2458 b,TOI-2458,TESS
+TOI-2459 b,TOI-2459,TESS
+TOI-248 b,TOI-248,TESS
+TOI-2497 b,TOI-2497,TESS
+TOI-2518 b,TOI-2518,TESS
+TOI-2524 b,TOI-2524,TESS
+TOI-2529 b,TOI-2529,TESS
+TOI-2540 b,TOI-2540,TESS
+TOI-2545 b,TOI-2545,TESS
+TOI-2570 b,TOI-2570,TESS
+TOI-2578 b,TOI-2578,TESS
+TOI-2580 b,TOI-2580,TESS
+TOI-2589 b,TOI-2589,TESS
+TOI-262 b,TOI-262,TESS
+TOI-277 b,TOI-277,TESS
+TOI-2803 A b,TOI-2803 A,TESS
+TOI-2989 b,TOI-2989,TESS
+TOI-3053 b,TOI-3053,TESS
+TOI-3082 b,TOI-3082,TESS
+TOI-3160 A b,TOI-3160 A,TESS
+TOI-3235 b,TOI-3235,TESS
+TOI-3261 b,TOI-3261,TESS
+TOI-3331 A b,TOI-3331 A,TESS
+TOI-3353.01,TOI-3353,TESS
+TOI-3464 b,TOI-3464,TESS
+TOI-3585 b,TOI-3585,TESS
+TOI-3593 b,TOI-3593,TESS
+TOI-3693 b,TOI-3693,TESS
+TOI-375 b,TOI-375,TESS
+TOI-3819 b,TOI-3819,TESS
+TOI-3837 b,TOI-3837,TESS
+TOI-3877 b,TOI-3877,TESS
+TOI-3896 b,TOI-3896,TESS
+TOI-3912 b,TOI-3912,TESS
+TOI-3976 A b,TOI-3976 A,TESS
+TOI-3980 b,TOI-3980,TESS
+TOI-4137 b,TOI-4137,TESS
+TOI-4153 b,TOI-4153,TESS
+TOI-4201 b,TOI-4201,TESS
+TOI-426 b,TOI-426,TESS
+TOI-4342 b,TOI-4342,TESS
+TOI-4342 c,TOI-4342,TESS
+TOI-435 b,TOI-435,TESS
+TOI-4363 b,TOI-4363,TESS
+TOI-4443 c,TOI-4443,TESS
+TOI-4443.01,TOI-4443,TESS
+TOI-4458 b,TOI-4458,TESS
+TOI-4465 b,TOI-4465,TESS
+TOI-451 b,TOI-451,TESS
+TOI-451 c,TOI-451,TESS
+TOI-451 d,TOI-451,TESS
+TOI-4511 b,TOI-4511,TESS
+TOI-4551 b,TOI-4551,TESS
+TOI-4578 b,TOI-4578,TESS
+TOI-4582 b,TOI-4582,TESS
+TOI-4641 b,TOI-4641,TESS
+TOI-4662 b,TOI-4662,TESS
+TOI-480 b,TOI-480,TESS
+TOI-4851 b,TOI-4851,TESS
+TOI-5007 b,TOI-5007,TESS
+TOI-5108 b,TOI-5108,TESS
+TOI-5143 c,TOI-5143,TESS
+TOI-5153 b,TOI-5153,TESS
+TOI-5159 b,TOI-5159,TESS
+TOI-5289 b,TOI-5289,TESS
+TOI-5292 A b,TOI-5292 A,TESS
+TOI-5301 b,TOI-5301,TESS
+TOI-5335 b,TOI-5335,TESS
+TOI-5380 b,TOI-5380,TESS
+TOI-5386 A b,TOI-5386 A,TESS
+TOI-5388.01,TOI-5388,TESS
+TOI-540 b,TOI-540,TESS
+TOI-5486 b,TOI-5486,TESS
+TOI-5493 b,TOI-5493,TESS
+TOI-5515 b,TOI-5515,TESS
+TOI-5532 b,TOI-5532,TESS
+TOI-5543 b,TOI-5543,TESS
+TOI-561 b,TOI-561,TESS
+TOI-561 c,TOI-561,TESS
+TOI-561 d,TOI-561,TESS
+TOI-561 e,TOI-561,TESS
+TOI-5614 b,TOI-5614,TESS
+TOI-5628 A b,TOI-5628 A,TESS
+TOI-5630 b,TOI-5630,TESS
+TOI-5634 A b,TOI-5634 A,TESS
+TOI-5646 b,TOI-5646,TESS
+TOI-5688 A b,TOI-5688 A,TESS
+TOI-5728 b,TOI-5728,TESS
+TOI-5788 b,TOI-5788,TESS
+TOI-5788 c,TOI-5788,TESS
+TOI-5789 c,TOI-5789,TESS
+TOI-5799 b,TOI-5799,TESS
+TOI-5799 c,TOI-5799,TESS
+TOI-5800 b,TOI-5800,TESS
+TOI-5803 b,TOI-5803,TESS
+TOI-5806 b,TOI-5806,TESS
+TOI-5961 b,TOI-5961,TESS
+TOI-6041 b,TOI-6041,TESS
+TOI-6086 b,TOI-6086,TESS
+TOI-6109 b,TOI-6109,TESS
+TOI-6109 c,TOI-6109,TESS
+TOI-6130 b,TOI-6130,TESS
+TOI-6174 b,TOI-6174,TESS
+TOI-620 b,TOI-620,TESS
+TOI-6303 b,TOI-6303,TESS
+TOI-6330 b,TOI-6330,TESS
+TOI-640 b,TOI-640,TESS
+TOI-6434 b,TOI-6434,TESS
+TOI-6564 b,TOI-6564,TESS
+TOI-6647 b,TOI-6647,TESS
+TOI-669 b,TOI-669,TESS
+TOI-6692 b,TOI-6692,TESS
+TOI-6695 b,TOI-6695,TESS
+TOI-6716 b,TOI-6716,TESS
+TOI-672 b,TOI-672,TESS
+TOI-6842 A b,TOI-6842,TESS
+TOI-6894 b,TOI-6894,TESS
+TOI-7041 b,TOI-7041,TESS
+TOI-707 b,TOI-707,TESS
+TOI-712 b,TOI-712,TESS
+TOI-712 c,TOI-712,TESS
+TOI-712 d,TOI-712,TESS
+TOI-7176 b,TOI-7176,TESS
+TOI-733 b,TOI-733,TESS
+TOI-7333 b,TOI-7333,TESS
+TOI-7384 b,TOI-7384,TESS
+TOI-7510 b,TOI-7510,TESS
+TOI-7510 c,TOI-7510,TESS
+TOI-7510 d,TOI-7510,TESS
+TOI-756 b,TOI-756,TESS
+TOI-757 b,TOI-757,TESS
+TOI-763 b,TOI-763,TESS
+TOI-763 c,TOI-763,TESS
+TOI-771 b,TOI-771,TESS
+TOI-776 b,TOI-776,TESS
+TOI-776 c,TOI-776,TESS
+TOI-783 b,TOI-783,TESS
+TOI-858 B b,TOI-858 B,TESS
+TOI-880 c,TOI-880,TESS
+TOI-880.02,TOI-880,TESS
+TOI-908 b,TOI-908,TESS
+TOI-912 b,TOI-912,TESS
+TOI-929 b,TOI-929,TESS
+WASP-108 b,WASP-108,TESS
+WASP-84 c,WASP-84,TESS
