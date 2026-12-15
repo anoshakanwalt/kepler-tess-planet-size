@@ -14,10 +14,10 @@ data/
   processed/planets_clean.csv              4,796 transit planets, columns we use
   splits/test_planets.csv                  frozen held-out planets (do not regenerate)
 notebooks/
-  01_data.ipynb            cleaning, split, description (Person 1)
-  02_kepler_model.ipynb    Kepler models and tuning (Person 2)
-  03_transfer.ipynb        transfer test and fixes (Person 3)
-  04_interpretation.ipynb  importance and partial dependence (Person 4)
+  01_data.ipynb            cleaning, split, description
+  02_kepler_model.ipynb    Kepler models and tuning
+  03_transfer.ipynb        transfer test and fixes
+  04_interpretation.ipynb  interpretation and error analysis
 models/                    saved final model (kepler_model.joblib)
 report.ipynb               final report; runs top to bottom
 ```
