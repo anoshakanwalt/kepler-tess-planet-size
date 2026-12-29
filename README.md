@@ -18,6 +18,7 @@ notebooks/
   02_kepler_model.ipynb    Kepler models and tuning (Amira)
   03_transfer.ipynb        transfer test and fixes (Busra)
   04_interpretation.ipynb  importance and partial dependence (Soundous)
+  figures/                 interpretation figures from notebook 04
 models/                    saved final model (kepler_model.joblib)
 report.ipynb               final report; runs top to bottom
 ```
