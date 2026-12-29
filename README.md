@@ -14,10 +14,10 @@ data/
   processed/planets_clean.csv              4,796 transit planets, columns we use
   splits/test_planets.csv                  frozen held-out planets (do not regenerate)
 notebooks/
-  01_data.ipynb            cleaning, split, description (Person 1)
-  02_kepler_model.ipynb    Kepler models and tuning (Person 2)
-  03_transfer.ipynb        transfer test and fixes (Person 3)
-  04_interpretation.ipynb  importance and partial dependence (Person 4)
+  01_data.ipynb            cleaning, split, description (Anosha)
+  02_kepler_model.ipynb    Kepler models and tuning (Amira)
+  03_transfer.ipynb        transfer test and fixes (Busra)
+  04_interpretation.ipynb  importance and partial dependence (Soundous)
 models/                    saved final model (kepler_model.joblib)
 report.ipynb               final report; runs top to bottom
 ```
@@ -75,5 +75,5 @@ NASA Exoplanet Archive, Planetary Systems Composite Parameters (PSCompPars), doi
 - Split: 20% of Kepler and 30% of TESS host stars held out with `GroupShuffleSplit(random_state=42)`, grouped by `hostname`. Result: Kepler 2,222 train / 540 test, TESS 706 train / 313 test planets.
 - Eccentricity: 91% of known Kepler values are exactly 0 (against 38% for TESS), suggesting many Kepler orbits were assumed circular rather than measured. Kept as a predictor, flagged as a limitation.
 - Missing values: median imputation fitted on training data only, inside a scikit-learn `Pipeline`.
-- Metrics: R² on the log scale; RMSE and MAE on the log scale and in Earth radii.
+- Metrics: R² on the log scale; RMSE and MAE on the log scale and in Earth radii. Missions are compared with RMSE on the log scale, because R² depends on how much sizes vary in each test set.
 - `random_state=42` everywhere.
